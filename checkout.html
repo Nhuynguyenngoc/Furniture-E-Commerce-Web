@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link rel="shortcut icon" href="Images/img/logo.png">
+
+		<!-- CSS -->
+		<link href="css/bootstrap.min.css" rel="stylesheet">
+		<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+		<link href="css/tiny-slider.css" rel="stylesheet">
+		<link href="css/style.css" rel="stylesheet">
+		<script src="js/form-checkout.js"></script>
+		<title>Thanh toán đơn hàng - Donota </title>
+	<script>
+			// Function to populate provinces dropdown
+			function loadProvinces() {
+				const provinceDropdown = document.getElementById("c_province");
+			
+				provincesData.forEach(province => {
+					const option = document.createElement("option");
+					option.text = province.name;
+					provinceDropdown.add(option);
+				});
+			
+				// Trigger loading districts based on the selected province
+				loadDistricts();
+			}
+			
+			// Function to populate districts dropdown based on the selected province
+			function loadDistricts() {
+				const provinceDropdown = document.getElementById("c_province");
+				const districtDropdown = document.getElementById("c_district");
+			
+				// Get the selected province
+				const selectedProvince = provinceDropdown.options[provinceDropdown.selectedIndex].text;
+			
+				// Find the selected province in the data
+				const selectedProvinceData = provincesData.find(province => province.name === selectedProvince);
+			
+				// Clear existing options
+				districtDropdown.innerHTML = "";
+			
+				// Populate districts dropdown
+				if (selectedProvinceData) {
+					selectedProvinceData.districts.forEach(district => {
+						const option = document.createElement("option");
+						option.text = district;
+						districtDropdown.add(option);
+					});
+				}
+			}
+			
+			// Load provinces when the page loads
+			document.addEventListener("DOMContentLoaded", loadProvinces);
+		</script>
+	</head>
+
+	<body>
+
+		<!-- Start Hero Section -->
+				<div class="container">
+						<div class="col-lg-5">
+							<div class="check-out h1">
+								<h1>Thanh toán đơn hàng</h1>
+							</div>
+						</div>
+				</div>
+		<!-- End Hero Section -->
+
+		    <div class="container">
+		      <div class="row">
+		        <div class="col-md-6 mb-5 mb-md-0">
+		          <h4 class="h4 mb-3 text-black">Địa chỉ giao hàng</h4>
+		          <div class="p-3 p-lg-5 border bg-white">		
+					
+					<div class="form-group row">
+						<div class="col-md-12">
+						  <label for="c_name" class="text-black">Họ và tên <span class="text-danger">*</span></label>
+						  <input type="text" class="form-control" id="c_name" name="c_name" >
+						</div>
+					  </div>
+
+		            <div class="form-group row">
+		              <div class="col-md-6">
+		                <label for="c_phone" class="text-black">Số điện thoại <span class="text-danger">*</span></label>
+		                <input type="text" class="form-control" id="c_phone" name="c_phone">
+		              </div>
+		              <div class="col-md-6">
+		                <label for="c_mail" class="text-black">Địa chỉ Email<span class="text-danger">*</span></label>
+		                <input type="text" class="form-control" id="c_mail" name="c_mail">
+		              </div>
+		            </div>
+
+		            <div class="form-group row">
+						<div class="col-md-6">
+							<label for="c_province" class="text-black">Tỉnh/Thành phố <span class="text-danger">*</span></label>
+							<select class="form-select" id="c_province" name="c_province" placeholder="Chọn tỉnh/ thành phố"></select>
+						</div>
+						<div class="col-md-6">
+							<label for="c_district" class="text-black">Quận/Huyện<span class="text-danger">*</span></label>
+							<select class="form-select" id="c_district" name="c_district" onchange="loadDistricts()"placeholder="Chọn quận/huyện/thị xã"></select>
+						</div>
+					</div>
+					
+
+		            <div class="form-group row">
+		              <div class="col-md-12">
+		                <label for="c_address" class="text-black">Địa chỉ <span class="text-danger">*</span></label>
+		                <input type="text" class="form-control" id="c_address" name="c_address" placeholder="Số nhà, tên đường ">
+		              </div>
+		            </div>
+
+		            <div class="form-group">
+		              <label for="c_create_account" class="text-black" data-bs-toggle="collapse" href="#create_an_account" role="button" aria-expanded="false" aria-controls="create_an_account"><input type="checkbox" value="1" id="c_create_account"> Tạo tài khoản?</label>
+		            </div>
+
+		            <div class="form-group">
+		              <label for="c_order_notes" class="text-black">Ghi chú</label>
+		              <textarea name="c_order_notes" id="c_order_notes" cols="30" rows="5" class="form-control" placeholder="Ghi chú cho đơn hàng của bạn"></textarea>
+		            </div><br>
+
+					<div class="form-group">
+						<label for="c_momo" class="text-black" data-bs-toggle="collapse" href="#" role="button" aria-expanded="false" aria-controls="momo">
+							<input type="radio" value="1" id="c_momo" name="paymentOption"> Thanh toán với Momo
+						</label><br>
+						<label for="c_qr" class="text-black" data-bs-toggle="collapse" href="#" role="button" aria-expanded="false" aria-controls="qr">
+							<input type="radio" value="2" id="c_qr" name="paymentOption"> Thanh toán với QR Code
+						</label><br>
+						<label for="c_cash" class="text-black" data-bs-toggle="collapse" href="#" role="button" aria-expanded="false" aria-controls="cash">
+							<input type="radio" value="3" id="c_cash" name="paymentOption"> Thanh toán khi nhận hàng
+						</label>
+					</div>
+
+					
+		          </div>
+		        </div>
+		        <div class="col-md-6">
+
+		          <div class="row mb-5">
+		            <div class="col-md-12">
+		              <h4 class="h4 mb-3 text-black">Mã giảm giá</h4>
+		              <div class="p-3 p-lg-5 border bg-white">
+
+		                <label for="c_code" class="text-black mb-3">Nhập mã giảm giá</label>
+		                <div class="input-group w-75 couponcode-wrap">
+		                  <input type="text" class="form-control me-2" id="c_code" placeholder="Coupon Code" aria-label="Coupon Code" aria-describedby="button-addon2">
+		                  <div class="input-group-append">
+		                    <button class="btn btn-secondary" type="button" id="button-addon2">Áp dụng</button>
+		                  </div>
+		                </div>
+
+		              </div>
+		            </div>
+		          </div>
+
+		          <div class="row mb-5">
+		            <div class="col-md-12">
+		              <h4 class="h4 mb-3 text-black">Đơn hàng của bạn</h4>
+		              <div class="p-3 p-lg-5 border bg-white">
+		                <table class="table site-block-order-table mb-5">
+		                  <thead>
+		                    <th>Sản phẩm</th>
+		                    <th>Tổng cộng</th>
+		                  </thead>
+		                  <tbody>
+		                    <tr>
+		                      <td>Top Up T-Shirt <strong class="mx-2">x</strong> 1</td>
+		                      <td>$250.00</td>
+		                    </tr>
+		                    <tr>
+		                      <td>Polo Shirt <strong class="mx-2">x</strong>   1</td>
+		                      <td>$100.00</td>
+		                    </tr>
+		                    <tr>
+		                      <td class="text-black font-weight-bold"><strong>Thành tiền</strong></td>
+		                      <td class="text-black">$350.00</td>
+		                    </tr>
+		                    <tr>
+		                      <td class="text-black font-weight-bold"><strong>Tổng cộng</strong></td>
+		                      <td class="text-black font-weight-bold"><strong>$350.00</strong></td>
+		                    </tr>
+		                  </tbody>
+		                </table>
+
+		                <div class="form-group">
+		                  <button class=" btn btn-secondary" onclick="window.location='thankyou.html'">Đặt hàng</button>
+		                </div>
+
+		              </div>
+		            </div>
+		          </div>
+
+		        </div>
+		      </div>
+		      <!-- </form> -->
+		    </div>
+
+	</body>
+
+</html>

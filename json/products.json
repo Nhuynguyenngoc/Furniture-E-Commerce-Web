@@ -1,0 +1,342 @@
+[
+    {
+        "id": 1,
+        "sku":"DOBA3001",
+        "name":"Bàn đầu giường Neoclassical 3 ngăn bằng gỗ trắng ngọc trai",
+        "price": 11500000,
+        "quantity": 10,
+        "image": "Images/SP/1-1bandg-neo.png",
+        "sub_image1": "Images/SP/1-2bandg-neo.png",
+        "sub_image2": "Images/SP/1-3bandg-neo.png",
+        "description": "Bàn đầu giường Neoclassical 3 ngăn sơn Lacquer 7 lớp, mang đến vẻ quý phái với hoa văn cổ điển Pháp. Được nghệ nhân chạm trổ tinh xảo, màu sơn vàng đồng nổi bật trên nền trắng ngọc trai, tạo điểm nhấn sang trọng, hoàn hảo cho không gian phòng ngủ.",
+        "category": {
+            "color": ["Trắng", "Kem", "Vàng"],
+            "type": ["Bàn"],
+            "material": ["Gỗ"],
+            "collection": ["Neoclassical"]
+        }
+    },
+    {
+        "id": 2,
+        "sku": "DOBA4002",
+        "name":"Bàn Twist Tropical gỗ sồi nâu tự nhiên",
+        "price": 5100000,
+        "quantity": 10,
+        "image": "Images/SP/2-1bantwist-trop.png",
+        "sub_image1": "Images/SP/2-2bantwist-trop.png",
+        "sub_image2": "Images/SP/2-3bantwist-trop.png",
+        "description": "Bàn Twist Tropical gỗ sồi nâu tự nhiên, kích thước 80 x 140 x 720 cm. Chất liệu khung gỗ sồi và mặt gỗ ghép, sơn màu tự nhiên hoặc màu Wanut. Phần cạnh mặt bàn được làm vát mép, tạo sự nhẹ nhàng và tinh tế trong thiết kế nội thất.",
+        "category": {
+            "color": ["Nâu", "Tự nhiên", "Walnut"],
+            "type": ["Bàn"],
+            "material": ["Gỗ", "MDF"],
+            "collection": ["Tropical"]
+        }
+    },
+    {
+        "id": 3,
+        "sku": "DOBA4003",
+        "name":"Bàn trà Tropical mây đan 2 tầng kính ",
+        "price": 3190000,
+        "quantity": 10,
+        "image": "Images/SP/3-1bantra-trop.png",
+        "sub_image1": "Images/SP/3-2bantra-trop.png",
+        "sub_image2": "Images/SP/3-3bantra-trop.png",
+        "description": "Bàn trà Tropical mây đan 2 tầng kính, kết hợp mây tự nhiên và khung gỗ sồi nguyên khối. Kích thước 86cm x 86cm x 45cm, thiết kế tinh tế, tiện ích cho không gian hiện đại.",
+        "category": {
+            "color": ["Trắng", "Nâu", "Be", "Tự nhiên"],
+            "type": ["Bàn"],
+            "material": ["Gỗ", "Mây", "Kính"],
+            "collection": ["Tropical"]
+        }
+    },
+    {
+        "id": 4,
+        "sku": "DOGH1004",
+        "name":"Sofa đơn Indochine gỗ đan mây nâu đen",
+        "price": 5400000,
+        "quantity": 10,
+        "image": "Images/SP/4-1sofadon-indo.png",
+        "sub_image1": "Images/SP/4-2sofadon-indo.png",
+        "sub_image2": "Images/SP/4-3sofadon-indo.png",
+        "description": "Sofa đơn Indochine gỗ đan mây nâu đen là sự kết hợp hoàn hảo giữa gỗ sồi tần bì và đan mây tự nhiên. Khung gỗ tần bì có thể sơn màu Walnut, Brown hoặc Nature. Chất liệu bền bỉ từ gỗ tần bì, nệm Simili Cleo hoặc vải nỉ cao cấp. Kích thước ghế: 800x800 x 450 (mm), tựa cao 900mm. Thiết kế độc đáo và chất liệu cao cấp đảm bảo sự thoải mái và đẳng cấp cho không gian nghỉ ngơi của bạn.",
+        "category": {
+            "color": ["Trắng", "Nâu", "Be", "Đen", "Tự nhiên", "Walnut"],
+            "type": ["Ghế"],
+            "material": ["Gỗ", "Mây", "Vải", "Simili Cleo"],
+            "collection": ["Indochine"]
+        }
+    },
+    {
+        "id": 5,
+        "sku": "DOGH1005",
+        "name":"Sofa Indochine gỗ đan mây nâu đen",
+        "price": 8900000,
+        "quantity": 10,
+        "image": "Images/SP/5-1sofa-indo.png",
+        "sub_image1": "Images/SP/5-2sofa-indo.png",
+        "sub_image2": "Images/SP/5-3sofa-indo.png",
+        "description": "Sofa Indochine gỗ sồi tần bì kết hợp đan mây tự nhiên, với kích thước 2m3 x 0.8m x 0.9m. Chất liệu mây nhựa nhập khẩu từ Indonesia, nhẹ nhàng và mềm mại, tăng thêm sự thoải mái cho không gian nghỉ ngơi. Thiết kế độc đáo và chất liệu đẳng cấp tạo nên một sản phẩm sofa sang trọng và ấn tượng.",
+        "category": {
+            "color": ["Trắng", "Nâu", "Be", "Đen", "Tự nhiên", "Walnut"],
+            "type": ["Ghế"],
+            "material": ["Gỗ", "Mây", "Vải", "Da"],
+            "collection": ["Indochine"]
+        }
+    },
+    {
+        "id": 6,
+        "sku": "DOGH2006",
+        "name":"Ghế ăn Minimalism gỗ cao su màu nâu",
+        "price": 1990000,
+        "quantity": 10,
+        "image": "Images/SP/6-1ghean-mini.png",
+        "sub_image1": "Images/SP/6-2ghean-mini.png",
+        "sub_image2": "Images/SP/6-3ghean-mini.png",
+        "description": "Ghế ăn Minimalism có một khung gọn nhẹ và thon gọn với kích thức 50cm x 56cm x 47cm/80cm, thường làm từ chất liệu như gỗ hoặc kim loại. Với đường nét đơn giản và không có những chi tiết phức tạp, ghế ăn này tạo cảm giác gọn gàng và không gian trong phòng ăn.",
+        "category": {
+            "color": ["Nâu", "Be", "Kem", "Tự nhiên"],
+            "type": ["Ghế"],
+            "material": ["Gỗ", "Vải"],
+            "collection": ["Minimalism"]
+        }
+    },
+    {
+        "id": 7,
+        "sku": "DOGH3007",
+        "name":"Ghế ăn Neoclassical gỗ bọc vải tuýt nâu bạc",
+        "price": 1600000,
+        "quantity": 10,
+        "image": "Images/SP/7-1ghean-neo.png",
+        "sub_image1": "Images/SP/7-2ghean-neo.png",
+        "sub_image2": "Images/SP/7-3ghean-neo.png",
+        "description": "Ghế ăn Neoclassical gỗ bọc vải tuýt nâu bạc, kích thước 4,61W x 68,58D x 107,95H. Chân hình thanh kiếm cổ điển, khung gỗ lộ ra ngoài được trang trí bằng sơn bạc mềm, tạo điểm nhấn độc đáo. Ghế nổi bật với phần lưng hình bầu dục và chỗ ngồi chật hẹp, bọc bằng vải tuýt chải bóng lung linh, mang đến sự sang trọng và độ ấm áp cho không gian bàn ăn. Ghế được thiết kế với sự thoải mái cao cấp với nệm và lưng bọc ngoài.",
+        "category": {
+            "color": ["Be", "Kem", "Bạc", "Tự nhiên"],
+            "type": ["Ghế"],
+            "material": ["Gỗ", "Vải"],
+            "collection": ["Neoclassical"]
+        }
+    },
+    {
+        "id": 8,
+        "sku": "DOGH4008",
+        "name":"Ghế Wishbone Tropical gỗ tần bì đan cói nâu sáng",
+        "price": 2100000,
+        "quantity": 10,
+        "image": "Images/SP/8-1ghewishbone-trop.png",
+        "sub_image1": "Images/SP/8-2ghewishbone-trop.png",
+        "sub_image2": "Images/SP/8-3ghewishbone-trop.png",
+        "description": "Ghế Wishbone Tropical là tác phẩm nghệ thuật với khung gỗ tần bì và đan cói nâu sáng. Màu sắc tự nhiên và nâu tạo điểm nhấn tinh tế. Kích thước xấp xỉ 45cm chiều cao mặt ngồi, cao 75cm và rộng 55x50cm, tạo nên sự thoải mái và phong cách cho không gian. Thiết kế hiện đại và chất liệu tự nhiên kết hợp, Ghế Wishbone Tropical là sự lựa chọn lý tưởng để làm mới không gian nội thất của bạn.",
+        "category": {
+            "color": ["Nâu", "Be", "Tự nhiên"],
+            "type": ["Ghế"],
+            "material": ["Gỗ", "Cói"],
+            "collection": ["Tropical"]
+        }
+    },
+    {
+        "id": 9,
+        "sku": "DOGI1009",
+        "name":"Giường Indochine 1m8x2m gỗ nâu đen",
+        "price": 22900000,
+        "quantity": 10,
+        "image": "Images/SP/9-1giuong-indo.png",
+        "sub_image1": "Images/SP/9-2giuong-indo.png",
+        "sub_image2": "Images/SP/9-3giuong-indo.png",
+        "description": "Giường Indochine 1m8x2m gỗ nâu đen là điểm nhấn sang trọng trong không gian nghỉ ngơi. Chế tác từ gỗ sồi tần bì tự nhiên nhập khẩu, giường mang đến nét đẹp mộc mạc và đẳng cấp. Với kích thước 1m8x2m, nó tạo ra không gian thoải mái và sang trọng cho giấc ngủ. Sự kết hợp giữa chất liệu cao cấp và thiết kế hiện đại làm cho giường Indochine trở thành điểm nhấn quan trọng trong trang trí nội thất.",
+        "category": {
+            "color": ["Đen", "Vàng", "Tự nhiên"],
+            "type": ["Giường"],
+            "material": ["Gỗ", "Mây"],
+            "collection": ["Indochine"]
+        }
+    },
+    {
+        "id": 10,
+        "sku": "DOGI2010",
+        "name":"Giường Minimalism 1m8x2m bọc da nâu",
+        "price": 57900000,
+        "quantity": 10,
+        "image": "Images/SP/10-1giuong-mini.png",
+        "sub_image1": "Images/SP/10-2giuong-mini.png",
+        "sub_image2": "Images/SP/10-3giuong-mini.png",
+        "description": "Giường Minimalism 1m8x2m bọc da nâu là biểu tượng của sự tối giản và sang trọng. Chân gỗ và khung gỗ bọc da Esprit cao cấp, tạo nên không gian ngủ đẳng cấp. Bọc da nâu ấm áp và mềm mại, kết hợp với kích thước rộng rãi 1m8x2m, giường không chỉ là nơi nghỉ ngơi mà còn là tác phẩm nghệ thuật hiện đại trong không gian phòng ngủ của bạn. Thả mình vào sự thoải mái và đẳng cấp với Giường Minimalism.",
+        "category": {
+            "color": ["Nâu", "Be"],
+            "type": ["Giường"],
+            "material": ["Gỗ", "Da"],
+            "collection": ["Minimalism"]
+        }
+    },
+    {
+        "id": 11,
+        "sku": "DOGI3011",
+        "name":"Giường Neoclassical 1m8x2m bọc da màu trắng",
+        "price": 39900000,
+        "quantity": 10,
+        "image": "Images/SP/11-1giuong-neo.png",
+        "sub_image1": "Images/SP/11-2giuong-neo.png",
+        "sub_image2": "Images/SP/11-3giuong-neo.png",
+        "description": "Giường Neoclassical 1m8x2m bọc da màu trắng là điểm nhấn tinh tế trong phòng ngủ. Khung gỗ và bọc da tạo nên vẻ sang trọng, kết hợp sự thoải mái và đẳng cấp. Với kích thước 1m8x2m, giường không chỉ là nơi nghỉ ngơi mà còn là phần quan trọng của thiết kế nội thất. Màu trắng tinh khôi, chất liệu bọc da mềm mại làm tăng thêm sự êm dịu và ấm áp cho không gian ngủ của bạn. Thư giãn và đắm chìm trong sự sang trọng với Giường Neoclassical này.",
+        "category": {
+            "color": ["Trắng", "Kem"],
+            "type": ["Giường"],
+            "material": ["Gỗ", "Da"],
+            "collection": ["Neoclassical"]
+        }
+    },
+    {
+        "id": 12,
+        "sku": "DOGI4012",
+        "name":"Giường Tropical 1m8x2m gỗ công nghiệp màu tự nhiên",
+        "price": 8900000,
+        "quantity": 10,
+        "image": "Images/SP/12-1giuong-trop.png",
+        "sub_image1": "Images/SP/12-2giuong-trop.png",
+        "sub_image2": "Images/SP/12-3giuong-trop.png",
+        "description": "Giường Tropical 1m8x2m gỗ công nghiệp màu tự nhiên là lựa chọn đẹp và tiện ích cho phòng ngủ. Chế tác từ Gỗ Công Nghiệp, giường mang đến vẻ đơn giản và mộc mạc. Chống mối mọt, chất liệu Gỗ MDF phủ melamine chống trầy xước và cong vênh, đảm bảo độ bền và dễ bảo quản. Với kích thước 1m8x2m, Giường Tropical là sự kết hợp hoàn hảo giữa thiết kế hiện đại và tính ứng dụng.",
+        "category": {
+            "color": ["Vàng", "Tự nhiên"],
+            "type": ["Giường"],
+            "material": ["Gỗ", "MDF"],
+            "collection": ["Tropical"]
+        }
+    },
+    {
+        "id": 13,
+        "sku": "DOTK2013",
+        "name":"Tủ Minimalism MDF chống ẩm màu trắng",
+        "price": 5100000,
+        "quantity": 10,
+        "image": "Images/SP/13-1tukinh-mini.png",
+        "sub_image1": "Images/SP/13-2tukinh-mini.png",
+        "sub_image2": "Images/SP/13-3tukinh-mini.png",
+        "description": "Tủ Minimalism MDF chống ẩm màu trắng là lựa chọn tinh tế cho không gian lưu trữ. Chế tác từ chất liệu MDF chống ẩm, tạo nên độ bền và khả năng chống nước. Với màu trắng thanh lịch, tủ không chỉ mang lại vẻ tươi mới mà còn tạo điểm nhấn đơn giản và hiện đại. Thiết kế đồng nhất và chất liệu chống ẩm làm cho Tủ Minimalism trở thành giải pháp lưu trữ hoàn hảo cho mọi không gian.",
+        "category": {
+            "color": ["Trắng"],
+            "type": ["Tủ kệ"],
+            "material": ["MDF"],
+            "collection": ["Minimalism"]
+        }
+    },
+    {
+        "id": 14,
+        "sku": "DOTK3014",
+        "name":"Kệ tivi Neoclassical 2m gỗ sồi tự nhiên màu trắng",
+        "price": 13450000,
+        "quantity": 10,
+        "image": "Images/SP/14-1ketv-neo.png",
+        "sub_image1": "Images/SP/14-2ketv-neo.png",
+        "sub_image2": "Images/SP/14-3ketv-neo.png",
+        "description": "Kệ TV Neoclassical 2m gỗ sồi tự nhiên màu trắng là điểm nhấn tuyệt vời cho phòng khách. Thiết kế độc đáo với các ngăn kéo, chạm khắc thủ công tinh tế mang lại vẻ sang trọng. Chất liệu gỗ sồi tự nhiên kết hợp màu trắng thanh lịch tạo nên sự hoàn hảo và tính thẩm mỹ cao. Kệ TV Neoclassical không chỉ là nơi đặt TV mà còn là điểm nhấn nghệ thuật cho không gian sống của bạn.",
+        "category": {
+            "color": ["Trắng", "Be", "Vàng"],
+            "type": ["Tủ kệ"],
+            "material": ["Gỗ"],
+            "collection": ["Neoclassical"]
+        }
+    },
+    {
+        "id": 15,
+        "sku": "DOTK4015",
+        "name":"Kệ tivi Tropical 1m8 gỗ MDF màu tự nhiên",
+        "price": 5800000,
+        "quantity": 10,
+        "image": "Images/SP/15-1ketv-trop.png",
+        "sub_image1": "Images/SP/15-2ketv-trop.png",
+        "sub_image2": "Images/SP/15-3ketv-trop.png",
+        "description": "Kệ TV Tropical 1m8 gỗ MDF màu tự nhiên là sự kết hợp tinh tế của thiết kế và chất liệu. Với kích thước 180 x 40 x 55 cm, kệ mang lại không gian lưu trữ lý tưởng cho TV và vật dụng khác. Chế tác từ Gỗ MDF Lõi Xanh và sơn 2K, kệ tivi không chỉ đảm bảo độ bền mà còn tạo điểm nhấn về màu sắc tự nhiên trong không gian sống của bạn.",
+        "category": {
+            "color": ["Be", "Vàng", "Tự nhiên"],
+            "type": ["Tủ kệ"],
+            "material": ["Gỗ", "MDF"],
+            "collection": ["Tropical"]
+        }
+    },
+    {
+        "id": 16,
+        "sku": "DODE1016",
+        "name":"Đèn đứng Indochine 1m4 thân gỗ vải chụp đèn màu nâu",
+        "price": 3600000,
+        "quantity": 10,
+        "image": "Images/SP/16-1dendung-indo.png",
+        "sub_image1": "Images/SP/16-2dendung-indo.png",
+        "sub_image2": "Images/SP/16-3dendung-indo.png",
+        "description": "Đèn đứng Indochine 1m4 với thân gỗ và chụp đèn vải màu nâu, mang đến không gian ấm cúng và sang trọng. Đèn sàn Retro với chụp đèn sáng tạo, truyền ánh sáng tốt và dịu dàng. Chất liệu gỗ chắc chắn, đế đèn không biến dạng, tạo nên vẻ sang trọng. Đèn có điện áp đa dạng từ 90-220V, công suất 40W, là sự lựa chọn hoàn hảo để làm mới không gian phòng khách của bạn.",
+        "category": {
+            "color": ["Đen", "Trắng", "Be", "Nâu"],
+            "type": ["Đèn"],
+            "material": ["Gỗ", "Vải"],
+            "collection": ["Indochine"]
+        }
+    },
+    {
+        "id": 17,
+        "sku": "DODE1017",
+        "name":"Đèn ngủ Indochine 0,6m thân gỗ vải chụp đèn màu nâu",
+        "price": 1390000,
+        "quantity": 10,
+        "image": "Images/SP/17-1denngu-indo.png",
+        "sub_image1": "Images/SP/17-2denngu-indo.png",
+        "sub_image2": "Images/SP/17-3denngu-indo.png",
+        "description": "Đèn ngủ Indochine 0,6m với thân gỗ và chụp đèn vải màu nâu, tạo điểm nhấn tinh tế cho không gian nghỉ ngơi. Bóng vải làm dịu ánh sáng, phát ra ánh sáng dịu nhẹ khuếch tán, tạo nên không gian ấm áp và thoải mái. Đèn sử dụng công suất 11-15W, phù hợp với điện áp 90V - 220V, mang lại không gian ngủ yên bình và trang trí hiện đại.",
+        "category": {
+            "color": ["Đen", "Trắng", "Be", "Nâu"],
+            "type": ["Đèn"],
+            "material": ["Gỗ", "Vải"],
+            "collection": ["Indochine"]
+        }
+    },
+    {
+        "id": 18,
+        "sku": "DODE2018",
+        "name":"Đèn đứng Minimalism kim loại màu đen",
+        "price": 3150000,
+        "quantity": 10,
+        "image": "Images/SP/18-1dendung-mini.png",
+        "sub_image1": "Images/SP/18-2dendung-mini.png",
+        "sub_image2": "Images/SP/18-3dendung-mini.png",
+        "description": "Đèn đứng Minimalism kim loại màu đen mang đến vẻ đẹp độc đáo với cấu trúc lệch tâm giống lá, tạo bóng râm nhẹ. Hướng ánh sáng có thể điều chỉnh linh hoạt, phù hợp với từng không gian. Chất liệu sắt và nhôm, sử dụng đèn LED tối đa 12W. Màu thủy tinh đẹp mắt Cashmere/Đen, trọng lượng nhẹ 1 kg.",
+        "category": {
+            "color": ["Đen"],
+            "type": ["Đèn"],
+            "material": ["Kim loại"],
+            "collection": ["Minimalism"]
+        }
+    },
+    {
+        "id": 19,
+        "sku": "DOKH1019",
+        "name":"Gương Indochine MDF tròn màu bạc viền nâu",
+        "price": 1750000,
+        "quantity": 10,
+        "image": "Images/SP/19-1guong-indo.png",
+        "sub_image1": "Images/SP/19-2guong-indo.png",
+        "sub_image2": "Images/SP/19-3guong-indo.png",
+        "description": "Gương Indochine tròn MDF màu bạc, viền nâu là điểm nhấn tinh tế trong trang trí. Chế tác từ chất liệu MDF và gương, có bán kính 20cm. Màu bạc và viền nâu tạo nên sự hài hòa và sang trọng, làm tăng vẻ đẹp của không gian. Gương Indochine không chỉ là một vật trang trí mà còn làm tăng sự rộng lớn và sáng tạo cho căn phòng của bạn.",
+        "category": {
+            "color": ["Đen", "Nâu", "Bạc"],
+            "type": ["Khác"],
+            "material": ["MDF", "Thủy tinh"],
+            "collection": ["Indochine"]
+        }
+    }, 
+    {
+        "id": 20,
+        "sku": "DOKH3020",
+        "name":"Gương Neoclassical gỗ màu trắng ngọc trai",
+        "price": 2390000,
+        "quantity": 10,
+        "image": "Images/SP/20-1guong-neo.png",
+        "sub_image1": "Images/SP/20-2guong-neo.png",
+        "sub_image2": "Images/SP/20-3guong-neo.png",
+        "description": "Gương Neoclassical gỗ màu trắng ngọc trai là điểm nhấn quý phái trong trang trí nội thất. Kích thước D49cm x CD70cm, trọng lượng 3.2kg, tạo nên sự tinh tế và nhẹ nhàng. Chất liệu gỗ màu trắng ngọc trai tạo bức phác thảo thanh lịch và sang trọng cho không gian. Gương Neoclassical không chỉ làm tăng vẻ đẹp mà còn mở rộng không gian và ánh sáng cho căn phòng.",
+        "category": {
+            "color": ["Trắng", "Bạc", "Kem"],
+            "type": ["Khác"],
+            "material": ["Gỗ", "Thủy tinh"],
+            "collection": ["Neoclassical"]
+        }
+    }    
+]

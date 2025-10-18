@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donota - Quản lý đơn hàng</title>
+
+    <link rel="stylesheet" href="css/ad-order.css">
+    <link rel="icon" href="img/logo.png" type="img/x-icon" />
+</head>
+<body>
+    <div class="wrapper">
+        <div class="section">
+            <div class="top_navbar">
+                <div class="col-search">
+                    <div class="search-wrapper">
+                        <div class="search-input">
+                            <input type="text" name="" placeholder="Tìm kiếm admin account" >
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-nav">
+                    <ul class="nav">
+                        <li class="nav-item">
+                            <img class="img-xs rounded-circle" src="img/team3.jpg" alt="User">
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="container">
+                <div class="content-header">
+                    <h2 class="content-title"> Quản lý đơn hàng </h2>
+                    <a href="#" class="btn btn-primary">+ Thêm đơn hàng</a>
+                </div>
+
+                
+
+                <div class="card table-section">
+                    <div class="card-body">
+                        <div class="row gutter-set">
+                            <div class="func-search me-auto">
+                                    <input type="text" name="" placeholder="Search" class="form-control">
+                            </div>
+                            <div class="func-filter">
+                                <select class="form-select">
+                                    <option value="" selected>Chờ xác nhận</option>
+                                    <option value="">Đã xác nhận</option>
+                                    <option value="">Show all</option>
+                                </select>
+                            </div>
+
+                            <div class="func-filter">
+                                <select class="form-select">
+                                    <option value="" selected>Hiển thị 20 </option>
+                                    <option value="">Hiển thị 30 </option>
+                                    <option value="">Hiển thị 40 </option>
+                                </select>
+                            </div>
+                        </div>
+                            <hr>
+                        <div class="">
+                            <table class="table-report table-hover">
+                                <thead>
+                                    <tr>
+                                        <td>Mã đơn hàng</td>
+                                        <td>Khách hàng</td>
+                                        <td>Tổng cộng</td>
+                                        <td>Trạng thái</td>
+                                        <td>Ngày thực hiện</td>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>#264749</td>
+                                        <td><b>Nguyễn Văn B</b></td>
+                                        <td>2.400.000đ</td>
+                                        <td><span class="status rounded-pill alert-pending">Chờ xác nhận</span></td>
+                                        <td>27-12-2023</td>
+                                        <td class="text-end">
+                                            <a href="#" class="btn btn-light">Edit</a>
+                                            <!-- dropdown //end -->
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>#567576</td>
+                                        <td><b>Nguyễn Diệu Huyền</b></td>
+                                        <td>65.830.000đ</td>
+                                        <td><span class="status rounded-pill alert-pending">Chờ xác nhận</span></td>
+                                        <td>27-12-2023</td>
+                                        <td class="text-end">
+                                            <a href="#" class="btn btn-light">Edit</a>
+                                            <!-- dropdown //end -->
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>#767855</td>
+                                        <td><b>Trần Ngọc Trinh</b></td>
+                                        <td>15.800.000đ</td>
+                                        <td><span class="status rounded-pill alert-delivered">Đã xác nhận</span></td>
+                                        <td>27-12-2023</td>
+                                        <td class="text-end">
+                                            <a href="#" class="btn btn-light">Edit</a>
+                                            <!-- dropdown //end -->
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="sidebar">
+            <div class="logo">
+                <img src="img/logo.png" alt="">
+            </div>
+            <ul>
+                <li>
+                    <a href="ad-dashboard.html">
+                        <span class="icon"></span>
+                        <span class="item">My Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="ad-product.html" target="_self">
+                        <span class="icon"></span>
+                        <span class="item ">Sản phẩm</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="ad-order.html">
+                        <span class="icon"></span>
+                        <span class="item green">Đơn hàng</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="ad-user.html">
+                        <span class="icon"></span>
+                        <span class="item">User</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="ad-deliver.html">
+                        <span class="icon"></span>
+                        <span class="item">Giao hàng</span>
+                    </a>
+                </li>
+            
+                <li>
+                    <a href="ad-blog.html">
+                        <span class="icon"></span>
+                        <span class="item">Blog</span>
+                    </a>
+                </li>
+
+
+                <hr>
+
+                <li>
+                    <a href="#">
+                        <span class="icon"></span>
+                        <span class="item">Cài đặt</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"></span>
+                        <span class="item">Đăng xuất</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>

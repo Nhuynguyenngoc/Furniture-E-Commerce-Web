@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<members>
+    <item>
+        <name>Lê Gia Huy</name>
+        <position>Nhóm trưởng</position>
+        <catchphrase>Mọi người có tin tui không?</catchphrase>
+        <photo>Images/img/team1.JPG</photo>
+    </item>
+    <item>
+        <name>Nguyễn Ngọc Như Ý</name>
+        <position>Thành viên</position>
+        <catchphrase>Giả bộ cho cái deadline cho có tinh thần làm bài đi.</catchphrase>
+        <photo>Images/img/team2.JPG</photo>
+    </item>
+    <item>
+        <name>Nguyễn Thanh Duy</name>
+        <position>Thành viên</position>
+        <catchphrase>Tui sao cũng được.</catchphrase>
+        <photo>Images/img/team3.JPG</photo>
+    </item>
+    <item>
+        <name>Trần Mai Phương</name>
+        <position>Thành viên</position>
+        <catchphrase>Chia code đi.</catchphrase>
+        <photo>Images/img/team4.JPG</photo>
+    </item>
+</members>
